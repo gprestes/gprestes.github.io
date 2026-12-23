@@ -6,7 +6,7 @@ group :development do
   gem 'jekyll', '4.4.1'
   gem 'rdiscount', '2.2.7.5'
   gem 'pygments.rb', '5.0.0'
-  gem 'RedCloth', '4.3.4'
+  gem 'RedCloth', '4.4.0'
   gem 'haml', '7.5.2'
   gem 'compass', '1.0.3'
   gem 'rubypants', '0.7.1'
