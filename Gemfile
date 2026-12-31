@@ -7,7 +7,7 @@ group :development do
   gem 'rdiscount', '2.2.7.5'
   gem 'pygments.rb', '5.0.0'
   gem 'RedCloth', '4.3.4'
-  gem 'haml', '7.5.2'
+  gem 'haml', '7.6.0'
   gem 'compass', '1.0.3'
   gem 'rubypants', '0.7.1'
   gem 'rb-fsevent', '0.11.2'
